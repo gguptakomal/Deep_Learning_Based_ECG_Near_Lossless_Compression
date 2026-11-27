@@ -1,0 +1,20 @@
+# Core
+numpy>=1.24
+scipy>=1.10
+Pillow>=9.5
+opencv-python>=4.7
+matplotlib>=3.7
+
+# Deep Learning
+torch>=2.0
+torchvision>=0.15
+compressai>=1.2.4
+
+# ECG / Signal processing
+wfdb>=4.1
+neurokit2>=0.2
+
+# Evaluation & Utilities
+scikit-learn>=1.2
+tqdm>=4.65
+pyyaml>=6.0
